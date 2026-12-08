@@ -90,7 +90,7 @@ const RAW_RUNTIME_STATE =
           ["jest", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:30.5.2"],\
           ["jest-environment-node", "npm:30.5.2"],\
           ["jest-util", "npm:30.5.1"],\
-          ["jquery", "npm:4.0.0"],\
+          ["jquery", "npm:4.1.0"],\
           ["jwt-decode", "npm:4.0.0"],\
           ["lau-frontend", "workspace:."],\
           ["lodash", "npm:4.18.1"],\
@@ -13391,10 +13391,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["jquery", [\
-      ["npm:4.0.0", {\
-        "packageLocation": "./.yarn/cache/jquery-npm-4.0.0-a7e8df4e00-722be14779.zip/node_modules/jquery/",\
+      ["npm:4.1.0", {\
+        "packageLocation": "./.yarn/cache/jquery-npm-4.1.0-cc4b22ddbd-e0d2655d01.zip/node_modules/jquery/",\
         "packageDependencies": [\
-          ["jquery", "npm:4.0.0"]\
+          ["jquery", "npm:4.1.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -13736,7 +13736,7 @@ const RAW_RUNTIME_STATE =
           ["jest", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:30.5.2"],\
           ["jest-environment-node", "npm:30.5.2"],\
           ["jest-util", "npm:30.5.1"],\
-          ["jquery", "npm:4.0.0"],\
+          ["jquery", "npm:4.1.0"],\
           ["jwt-decode", "npm:4.0.0"],\
           ["lau-frontend", "workspace:."],\
           ["lodash", "npm:4.18.1"],\
