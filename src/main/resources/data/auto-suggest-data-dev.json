@@ -231,6 +231,7 @@
   {"jurisdiction": "IA", "caseType": "BAIL"},
   {"jurisdiction": "NO_FAULT_DIVORCE", "caseType": "NO_FAULT_DIVORCE_BULKACTION"},
   {"jurisdiction": "PCQTEST", "caseType": "PCQQUESTIONS"},
+  {"jurisdiction": "PCS", "caseType": "PCS"},
   {"jurisdiction": "PRIVATELAW", "caseType": "C100"},
   {"jurisdiction": "PRIVATELAW", "caseType": "PRIVATELAW_EXCEPTIONRECORD"},
   {"jurisdiction": "PRIVATELAW", "caseType": "PRLAPPS"},
