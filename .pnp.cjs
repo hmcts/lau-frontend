@@ -82,7 +82,7 @@ const RAW_RUNTIME_STATE =
           ["eslint-plugin-jest", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:29.17.2"],\
           ["express", "npm:5.3.0"],\
           ["express-session", "npm:1.19.0"],\
-          ["globals", "npm:17.13.0"],\
+          ["globals", "npm:17.15.0"],\
           ["govuk-frontend", "npm:5.14.0"],\
           ["helmet", "npm:8.3.0"],\
           ["html-webpack-plugin", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:5.6.8"],\
@@ -11928,10 +11928,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["globals", [\
-      ["npm:17.13.0", {\
-        "packageLocation": "./.yarn/cache/globals-npm-17.13.0-c41b01048d-f723714cfb.zip/node_modules/globals/",\
+      ["npm:17.15.0", {\
+        "packageLocation": "./.yarn/cache/globals-npm-17.15.0-f823f97c47-0051f5dfa0.zip/node_modules/globals/",\
         "packageDependencies": [\
-          ["globals", "npm:17.13.0"]\
+          ["globals", "npm:17.15.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -13728,7 +13728,7 @@ const RAW_RUNTIME_STATE =
           ["eslint-plugin-jest", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:29.17.2"],\
           ["express", "npm:5.3.0"],\
           ["express-session", "npm:1.19.0"],\
-          ["globals", "npm:17.13.0"],\
+          ["globals", "npm:17.15.0"],\
           ["govuk-frontend", "npm:5.14.0"],\
           ["helmet", "npm:8.3.0"],\
           ["html-webpack-plugin", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:5.6.8"],\
