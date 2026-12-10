@@ -7626,8 +7626,8 @@ __metadata:
   linkType: hard
 
 "eslint-plugin-jest@npm:^29.0.1":
-  version: 29.17.2
-  resolution: "eslint-plugin-jest@npm:29.17.2"
+  version: 29.17.4
+  resolution: "eslint-plugin-jest@npm:29.17.4"
   dependencies:
     "@typescript-eslint/utils": "npm:^8.0.0"
   peerDependencies:
@@ -7642,7 +7642,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10/a8e09c00a75c02d22e5d4874dcef53006003ce4ce2a8f9ba362e3bc68d5fdc9d68d38fbacd7d9f867784e09cef4c136f15aa9a72ea1fbc99026bf900f670eb5f
+  checksum: 10/078c8090e4388affda6ab88c6a66f908be8596ed3d6ce71b3bd45b367a63bd4341a5cf9ab51b7849610dc02e798ed569f8bc8270a1252f81f089763ce11e254f
   languageName: node
   linkType: hard
 
@@ -8634,9 +8634,9 @@ __metadata:
   linkType: hard
 
 "helmet@npm:^8.0.0":
-  version: 8.3.0
-  resolution: "helmet@npm:8.3.0"
-  checksum: 10/077db98df8f8ea749aeab0f56eabe1f37d0ca2ae475c095bc30adf850fe714ea67469dc94b6a6e1b786cde25a40452784e20b728e59c63baa2b18ba12518a6fe
+  version: 8.3.1
+  resolution: "helmet@npm:8.3.1"
+  checksum: 10/9157c152a98c1460fb631eea38cb5f4111f5a11299b52b32d979435652bfe359e8c1979d683c8ad623f8ab7a83415874aa0dda162febc5e9211c29b36510c2e6
   languageName: node
   linkType: hard
 
@@ -10151,19 +10151,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lockgraph@npm:^0.9.0":
-  version: 0.9.0
-  resolution: "lockgraph@npm:0.9.0"
+"lockgraph@npm:^0.9.3":
+  version: 0.9.3
+  resolution: "lockgraph@npm:0.9.3"
   dependencies:
     node-fetch-native: "npm:^1.6.7"
-    pako: "npm:^3.0.1"
-    semver: "npm:^7.8.5"
+    pako: "npm:^3.0.3"
+    semver: "npm:^7.8.6"
   peerDependencies:
     "@yarnpkg/libzip": ">=3.0.0"
   peerDependenciesMeta:
     "@yarnpkg/libzip":
       optional: true
-  checksum: 10/cff972bbb1d29cbe2efecef21de7e1ac4cc1b05b4539ba104e79d0b6797d0df1b81b83a1a403da72660d9a6783c943ae45418907c97bb90dc7598e0ce2a2ddd6
+  checksum: 10/85995b2292d2b17b775cc561fe0464463594a71cca02675d1f26d2fe3000e3975270de7ce68bf723fae2d841b50e7afbc491f4297ec510da35a25efd4de09be8
   languageName: node
   linkType: hard
 
@@ -11349,7 +11349,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"pako@npm:^3.0.1":
+"pako@npm:^3.0.3":
   version: 3.0.3
   resolution: "pako@npm:3.0.3"
   checksum: 10/7d9182f7cfb9dc66d24a7d8492ddb6c4cc3fb5cb5da2e9c0d7f5ba6cd68c941230f93d4f2cc93dfe289d72525b3f9a9814bb7119861707ad2bd07019faf4f4f0
@@ -12337,6 +12337,15 @@ __metadata:
   bin:
     semver: bin/semver.js
   checksum: 10/9b01d2ff11e6e4a4539b7ca3c5f280c8704cb397a28504469f2ed4f00ad2194748d756647362a9712fff30984d15772ab7f083108c2fb508e2096ae9e708f22c
+  languageName: node
+  linkType: hard
+
+"semver@npm:^7.8.6":
+  version: 7.8.6
+  resolution: "semver@npm:7.8.6"
+  bin:
+    semver: bin/semver.js
+  checksum: 10/76fd62a781a9c58464e4d4b1b9c99c404063d8133fff8a0753e66b1bd826bfb720d843664e7ab1268c0fb7134d04df9f3b8788eb2f1000c509648e0eeac03921
   languageName: node
   linkType: hard
 
@@ -13827,8 +13836,8 @@ __metadata:
   linkType: hard
 
 "webpack-cli@npm:^7.3.1":
-  version: 7.3.1
-  resolution: "webpack-cli@npm:7.3.1"
+  version: 7.3.3
+  resolution: "webpack-cli@npm:7.3.3"
   dependencies:
     "@discoveryjs/json-ext": "npm:^1.1.0"
     commander: "npm:^14.0.3"
@@ -13837,7 +13846,7 @@ __metadata:
     rechoir: "npm:^1.0.0"
     webpack-merge: "npm:^6.0.1"
   peerDependencies:
-    "@bomb.sh/tab": ^0.0.22
+    "@bomb.sh/tab": ^0.0.22 || ^0.0.23
     js-yaml: ^4.0.0 || ^5.0.0
     json5: ^2.2.3
     toml: ^3.0.0 || ^4.0.0 || ^5.0.0
@@ -13859,13 +13868,13 @@ __metadata:
       optional: true
   bin:
     webpack-cli: bin/cli.js
-  checksum: 10/e3966b4e0f86e36ebba92e296529b1de07ac708d09015b3bfb9526b7db3c240ec30ceba1bc7809427b7ea3a707345b9deba077eee09a7ba7a7314b4c0ce8fdbb
+  checksum: 10/68cfd27e241501534197bb5a30df56514694c684d04318f425ed9e2ad5ceb458fb1ee935d985ee1c5527ca3522a99dc21786bda98b313183d87ec820b103e107
   languageName: node
   linkType: hard
 
 "webpack-dev-middleware@npm:^8.0.0":
-  version: 8.7.1
-  resolution: "webpack-dev-middleware@npm:8.7.1"
+  version: 8.7.4
+  resolution: "webpack-dev-middleware@npm:8.7.4"
   dependencies:
     memfs: "npm:^4.68.2"
     mime-db: "npm:^1.54.0"
@@ -13879,7 +13888,7 @@ __metadata:
   peerDependenciesMeta:
     webpack:
       optional: true
-  checksum: 10/e4c4ea0e2d42df5b8cb727d04a7fe9c1e96de56234f75d435e0729558682352a7871948a438b1be5c9ce91d460d922e6a31bc0193fbe7ec16cf3aaf695b2785b
+  checksum: 10/fc59ff8488d7807e67c21020ddb88242a94b1f0d35b12d9baa9871f2a918ea8a396e6a7bfe5ff687ab74b7f0a20124b458366f81ec537732b36846a8d4c6a82b
   languageName: node
   linkType: hard
 
@@ -14260,18 +14269,18 @@ __metadata:
   linkType: hard
 
 "yarn-audit-fix@npm:^11.0.0":
-  version: 11.1.0
-  resolution: "yarn-audit-fix@npm:11.1.0"
+  version: 11.1.2
+  resolution: "yarn-audit-fix@npm:11.1.2"
   dependencies:
     "@types/semver": "npm:^7.8.0"
     "@yarnpkg/libzip": "npm:^3.2.2"
     fast-glob: "npm:^3.3.3"
-    lockgraph: "npm:^0.9.0"
+    lockgraph: "npm:^0.9.3"
     minimist: "npm:^1.2.8"
     semver: "npm:^7.8.5"
   bin:
     yarn-audit-fix: target/esm/cli.mjs
-  checksum: 10/0e9dfbaa0d1860ac0d5f23f704255d999a8f87aad6621ee531916d35fdf94511cf78c088ea265ca85ef929328d702383519c32e3fe0b186f1c13b4bbd7c3034e
+  checksum: 10/c787ba835647ce5a24edbbc4d54aafe229f2e8c3213ac5807a230383051fc2b953acd2b67955bb405848776cbe41f1011b69b3e5afc9004f0118c879d38e5ecf
   languageName: node
   linkType: hard
 
