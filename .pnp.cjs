@@ -102,7 +102,7 @@ const RAW_RUNTIME_STATE =
           ["nodemon", "npm:3.1.14"],\
           ["nunjucks", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:3.2.4"],\
           ["pa11y", "npm:10.0.0"],\
-          ["playwright", "npm:1.64.1"],\
+          ["playwright", "npm:1.65.2"],\
           ["postcss", "npm:8.5.34"],\
           ["redis", "npm:6.3.1"],\
           ["sass", "npm:1.109.0"],\
@@ -13736,7 +13736,7 @@ const RAW_RUNTIME_STATE =
           ["nodemon", "npm:3.1.14"],\
           ["nunjucks", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:3.2.4"],\
           ["pa11y", "npm:10.0.0"],\
-          ["playwright", "npm:1.64.1"],\
+          ["playwright", "npm:1.65.2"],\
           ["postcss", "npm:8.5.34"],\
           ["redis", "npm:6.3.1"],\
           ["sass", "npm:1.109.0"],\
@@ -15454,20 +15454,20 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["playwright", [\
-      ["npm:1.64.1", {\
-        "packageLocation": "./.yarn/cache/playwright-npm-1.64.1-cf8187a4bc-1096fa91e4.zip/node_modules/playwright/",\
+      ["npm:1.65.2", {\
+        "packageLocation": "./.yarn/cache/playwright-npm-1.65.2-e62f637ba3-b688daed23.zip/node_modules/playwright/",\
         "packageDependencies": [\
-          ["playwright", "npm:1.64.1"],\
-          ["playwright-core", "npm:1.64.1"]\
+          ["playwright", "npm:1.65.2"],\
+          ["playwright-core", "npm:1.65.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["playwright-core", [\
-      ["npm:1.64.1", {\
-        "packageLocation": "./.yarn/cache/playwright-core-npm-1.64.1-d944d2b0cc-4a173590bc.zip/node_modules/playwright-core/",\
+      ["npm:1.65.2", {\
+        "packageLocation": "./.yarn/cache/playwright-core-npm-1.65.2-91f3a24914-e48bdde4e2.zip/node_modules/playwright-core/",\
         "packageDependencies": [\
-          ["playwright-core", "npm:1.64.1"]\
+          ["playwright-core", "npm:1.65.2"]\
         ],\
         "linkType": "HARD"\
       }]\
