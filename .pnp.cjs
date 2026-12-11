@@ -105,7 +105,7 @@ const RAW_RUNTIME_STATE =
           ["playwright", "npm:1.64.1"],\
           ["postcss", "npm:8.5.34"],\
           ["redis", "npm:6.3.1"],\
-          ["sass", "npm:1.108.2"],\
+          ["sass", "npm:1.109.0"],\
           ["sass-loader", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:17.1.1"],\
           ["serve-favicon", "npm:2.5.1"],\
           ["sinon", "npm:22.1.0"],\
@@ -13751,7 +13751,7 @@ const RAW_RUNTIME_STATE =
           ["playwright", "npm:1.64.1"],\
           ["postcss", "npm:8.5.34"],\
           ["redis", "npm:6.3.1"],\
-          ["sass", "npm:1.108.2"],\
+          ["sass", "npm:1.109.0"],\
           ["sass-loader", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:17.1.1"],\
           ["serve-favicon", "npm:2.5.1"],\
           ["sinon", "npm:22.1.0"],\
@@ -16332,13 +16332,13 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["sass", [\
-      ["npm:1.108.2", {\
-        "packageLocation": "./.yarn/cache/sass-npm-1.108.2-5fa8c6c24d-44df98c784.zip/node_modules/sass/",\
+      ["npm:1.109.0", {\
+        "packageLocation": "./.yarn/cache/sass-npm-1.109.0-8c5338bee5-7ad04d771f.zip/node_modules/sass/",\
         "packageDependencies": [\
           ["@parcel/watcher", "npm:2.6.0"],\
           ["chokidar", "npm:5.0.0"],\
           ["immutable", "npm:5.1.9"],\
-          ["sass", "npm:1.108.2"],\
+          ["sass", "npm:1.109.0"],\
           ["source-map-js", "npm:1.2.2"]\
         ],\
         "linkType": "HARD"\
@@ -16360,7 +16360,7 @@ const RAW_RUNTIME_STATE =
           ["@types/sass", null],\
           ["@types/sass-embedded", null],\
           ["@types/webpack", null],\
-          ["sass", "npm:1.108.2"],\
+          ["sass", "npm:1.109.0"],\
           ["sass-embedded", null],\
           ["sass-loader", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:17.1.1"],\
           ["webpack", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:5.113.0"]\
