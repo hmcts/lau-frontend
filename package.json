@@ -147,6 +147,7 @@
   },
   "resolutions": {
     "@azure/msal-node@npm:^6.0.0": "npm:@azure/msal-node@7.2.4",
-    "cross-spawn": "7.1.2"
+    "cross-spawn": "7.1.2",
+    "tar": "npm:8.1.0"
   }
 }
