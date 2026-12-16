@@ -549,7 +549,7 @@ const RAW_RUNTIME_STATE =
           ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
           ["gensync", "npm:1.0.0-beta.2"],\
           ["json5", "npm:2.2.3"],\
-          ["semver", "npm:6.3.1"]\
+          ["semver", "npm:6.3.2"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -722,7 +722,7 @@ const RAW_RUNTIME_STATE =
           ["@babel/helper-validator-option", "npm:7.29.17"],\
           ["browserslist", "npm:4.29.5"],\
           ["lru-cache", "npm:5.1.1"],\
-          ["semver", "npm:6.3.1"]\
+          ["semver", "npm:6.3.2"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -6695,7 +6695,7 @@ const RAW_RUNTIME_STATE =
           ["npm-run-path", "npm:6.0.0"],\
           ["progress", "npm:2.0.3"],\
           ["rxjs", "npm:7.8.2"],\
-          ["semver", "npm:7.8.0"],\
+          ["semver", "npm:7.8.6"],\
           ["source-map", "npm:0.7.6"],\
           ["tree-kill", "npm:1.2.2"],\
           ["tslib", "npm:2.8.1"],\
@@ -6721,7 +6721,7 @@ const RAW_RUNTIME_STATE =
           ["@stryker-mutator/instrumenter", "npm:10.1.1"],\
           ["@stryker-mutator/util", "npm:10.1.1"],\
           ["angular-html-parser", "npm:10.11.0"],\
-          ["semver", "npm:7.8.5"],\
+          ["semver", "npm:7.8.6"],\
           ["tslib", "npm:2.8.1"],\
           ["weapon-regex", "npm:2.0.6"]\
         ],\
@@ -6744,7 +6744,7 @@ const RAW_RUNTIME_STATE =
           ["@stryker-mutator/jest-runner", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:10.1.1"],\
           ["@stryker-mutator/util", "npm:10.1.1"],\
           ["@types/stryker-mutator__core", null],\
-          ["semver", "npm:7.8.5"],\
+          ["semver", "npm:7.8.6"],\
           ["tslib", "npm:2.8.1"]\
         ],\
         "packagePeers": [\
@@ -7610,7 +7610,7 @@ const RAW_RUNTIME_STATE =
           ["@typescript-eslint/visitor-keys", "npm:8.71.1"],\
           ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
           ["minimatch", "npm:10.2.5"],\
-          ["semver", "npm:7.8.0"],\
+          ["semver", "npm:7.8.6"],\
           ["tinyglobby", "npm:0.2.17"],\
           ["ts-api-utils", "virtual:6efa36312c4c18b1bd2a1d083709053d4c2d4b813fcd9071dd062a011466ab325990d95065cf8f4692d5e94ff7273ec510a6d03dd834d28bbfffe5dea0ac6972#npm:2.5.0"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"]\
@@ -7632,7 +7632,7 @@ const RAW_RUNTIME_STATE =
           ["@typescript-eslint/visitor-keys", "npm:8.72.1"],\
           ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
           ["minimatch", "npm:10.2.5"],\
-          ["semver", "npm:7.8.0"],\
+          ["semver", "npm:7.8.6"],\
           ["tinyglobby", "npm:0.2.17"],\
           ["ts-api-utils", "virtual:6efa36312c4c18b1bd2a1d083709053d4c2d4b813fcd9071dd062a011466ab325990d95065cf8f4692d5e94ff7273ec510a6d03dd834d28bbfffe5dea0ac6972#npm:2.5.0"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"]\
@@ -7654,7 +7654,7 @@ const RAW_RUNTIME_STATE =
           ["globby", "npm:11.1.0"],\
           ["is-glob", "npm:4.0.3"],\
           ["minimatch", "npm:9.0.3"],\
-          ["semver", "npm:7.8.0"],\
+          ["semver", "npm:7.8.6"],\
           ["ts-api-utils", "virtual:122f3025cdc5ae8c4a1662b762e6df1b85b80dc2ccbf96502c08289e33bdd562c47cc822767acfb54cc34a2c169319caf4b4af95b0a30587cf9b9469ca9a5a4d#npm:1.4.3"],\
           ["typescript", null]\
         ],\
@@ -7699,7 +7699,7 @@ const RAW_RUNTIME_STATE =
           ["@typescript-eslint/typescript-estree", "virtual:e3ea0cce45b33566c5d60b28f7ea8892265b7775a5e14662956ebcc5f7cdfdabc16e3baa7e171e3a15d802b2e866a1a1cf75f003ab61417cff35a322d0c9069c#npm:7.0.2"],\
           ["@typescript-eslint/utils", "virtual:23ceb0d8d11feb8ca11c67886268da28657cb9e5f01c55eeea617cec8edcb696831e81779ab4ac98f5b984e34baa9c9848a94e09f0863ae09ab4c9bf6b46e5f8#npm:7.0.2"],\
           ["eslint", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:10.16.0"],\
-          ["semver", "npm:7.8.0"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "packagePeers": [\
           "@types/eslint",\
@@ -10071,7 +10071,7 @@ const RAW_RUNTIME_STATE =
           ["postcss-modules-scope", "virtual:5e79ca85698d5f70597b64a45ad088e1298987d54146be875a2771300c482336ad6e8c2a402d6c9bee5466518a4bdd127b95a1cb8d037deae02e62cdfe7470ed#npm:3.2.1"],\
           ["postcss-modules-values", "virtual:5e79ca85698d5f70597b64a45ad088e1298987d54146be875a2771300c482336ad6e8c2a402d6c9bee5466518a4bdd127b95a1cb8d037deae02e62cdfe7470ed#npm:4.0.0"],\
           ["postcss-value-parser", "npm:4.2.0"],\
-          ["semver", "npm:7.8.0"],\
+          ["semver", "npm:7.8.6"],\
           ["webpack", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:5.112.2"]\
         ],\
         "packagePeers": [\
@@ -10624,7 +10624,7 @@ const RAW_RUNTIME_STATE =
           ["commander", "npm:10.0.1"],\
           ["editorconfig", "npm:1.0.7"],\
           ["minimatch", "npm:9.0.9"],\
-          ["semver", "npm:7.8.0"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -12804,7 +12804,7 @@ const RAW_RUNTIME_STATE =
           ["@istanbuljs/schema", "npm:0.1.6"],\
           ["istanbul-lib-coverage", "npm:3.2.2"],\
           ["istanbul-lib-instrument", "npm:6.0.3"],\
-          ["semver", "npm:7.8.0"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -13300,7 +13300,7 @@ const RAW_RUNTIME_STATE =
           ["jest-snapshot", "npm:30.5.2"],\
           ["jest-util", "npm:30.5.1"],\
           ["pretty-format", "npm:30.5.1"],\
-          ["semver", "npm:7.8.5"],\
+          ["semver", "npm:7.8.6"],\
           ["synckit", "npm:0.11.13"]\
         ],\
         "linkType": "HARD"\
@@ -13583,7 +13583,7 @@ const RAW_RUNTIME_STATE =
           ["lodash.isstring", "npm:4.0.1"],\
           ["lodash.once", "npm:4.1.1"],\
           ["ms", "npm:2.1.3"],\
-          ["semver", "npm:7.8.0"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -13852,7 +13852,7 @@ const RAW_RUNTIME_STATE =
           ["lockgraph", "virtual:e8ed364f1078c1fb1de06e67d9116451fe9466fe72031d171d21f43b4082944c4b25cd30d0d429757adf642cac4bd1063f6a43730a3559fa839d9d163853a68e#npm:0.9.0"],\
           ["node-fetch-native", "npm:1.6.7"],\
           ["pako", "npm:3.0.3"],\
-          ["semver", "npm:7.8.5"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "packagePeers": [\
           "@types/yarnpkg__libzip",\
@@ -14089,7 +14089,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/make-dir-npm-4.0.0-ec3cd921cc-bf0731a2dd.zip/node_modules/make-dir/",\
         "packageDependencies": [\
           ["make-dir", "npm:4.0.0"],\
-          ["semver", "npm:7.8.0"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -14834,7 +14834,7 @@ const RAW_RUNTIME_STATE =
           ["node-gyp", "npm:13.1.0"],\
           ["nopt", "npm:10.0.1"],\
           ["proc-log", "npm:7.0.0"],\
-          ["semver", "npm:7.8.0"],\
+          ["semver", "npm:7.8.6"],\
           ["tar", "npm:7.5.24"],\
           ["tinyglobby", "npm:0.2.17"],\
           ["undici", "npm:8.12.3"],\
@@ -14882,7 +14882,7 @@ const RAW_RUNTIME_STATE =
           ["minimatch", "npm:10.2.5"],\
           ["nodemon", "npm:3.1.14"],\
           ["pstree.remy", "npm:1.1.8"],\
-          ["semver", "npm:7.8.0"],\
+          ["semver", "npm:7.8.6"],\
           ["simple-update-notifier", "npm:2.0.0"],\
           ["supports-color", "npm:5.5.0"],\
           ["touch", "npm:3.1.1"],\
@@ -15221,7 +15221,7 @@ const RAW_RUNTIME_STATE =
           ["node.extend", "npm:2.0.3"],\
           ["pa11y", "npm:10.0.0"],\
           ["puppeteer", "npm:25.16.0"],\
-          ["semver", "npm:7.8.5"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -16402,24 +16402,17 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["semver", [\
-      ["npm:6.3.1", {\
-        "packageLocation": "./.yarn/cache/semver-npm-6.3.1-bcba31fdbe-1ef3a85bd0.zip/node_modules/semver/",\
+      ["npm:6.3.2", {\
+        "packageLocation": "./.yarn/cache/semver-npm-6.3.2-7d8788dad7-57f6808743.zip/node_modules/semver/",\
         "packageDependencies": [\
-          ["semver", "npm:6.3.1"]\
+          ["semver", "npm:6.3.2"]\
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:7.8.0", {\
-        "packageLocation": "./.yarn/cache/semver-npm-7.8.0-ee5fb7af58-039a8f68a5.zip/node_modules/semver/",\
+      ["npm:7.8.6", {\
+        "packageLocation": "./.yarn/cache/semver-npm-7.8.6-233581c96f-76fd62a781.zip/node_modules/semver/",\
         "packageDependencies": [\
-          ["semver", "npm:7.8.0"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
-      ["npm:7.8.5", {\
-        "packageLocation": "./.yarn/cache/semver-npm-7.8.5-785968bbf9-9b01d2ff11.zip/node_modules/semver/",\
-        "packageDependencies": [\
-          ["semver", "npm:7.8.5"]\
+          ["semver", "npm:7.8.6"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -16613,7 +16606,7 @@ const RAW_RUNTIME_STATE =
       ["npm:2.0.0", {\
         "packageLocation": "./.yarn/cache/simple-update-notifier-npm-2.0.0-4d6e5dba61-40bd4f96aa.zip/node_modules/simple-update-notifier/",\
         "packageDependencies": [\
-          ["semver", "npm:7.8.0"],\
+          ["semver", "npm:7.8.6"],\
           ["simple-update-notifier", "npm:2.0.0"]\
         ],\
         "linkType": "HARD"\
@@ -17627,7 +17620,7 @@ const RAW_RUNTIME_STATE =
           ["json5", "npm:2.2.3"],\
           ["lodash.memoize", "npm:4.1.2"],\
           ["make-error", "npm:1.3.6"],\
-          ["semver", "npm:7.8.5"],\
+          ["semver", "npm:7.8.6"],\
           ["ts-jest", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:29.4.15"],\
           ["type-fest", "npm:4.41.0"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
@@ -18724,7 +18717,7 @@ const RAW_RUNTIME_STATE =
           ["fast-glob", "npm:3.3.3"],\
           ["lockgraph", "virtual:e8ed364f1078c1fb1de06e67d9116451fe9466fe72031d171d21f43b4082944c4b25cd30d0d429757adf642cac4bd1063f6a43730a3559fa839d9d163853a68e#npm:0.9.0"],\
           ["minimist", "npm:1.2.8"],\
-          ["semver", "npm:7.8.5"],\
+          ["semver", "npm:7.8.6"],\
           ["yarn-audit-fix", "npm:11.1.0"]\
         ],\
         "linkType": "HARD"\
