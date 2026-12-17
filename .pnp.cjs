@@ -115,7 +115,7 @@ const RAW_RUNTIME_STATE =
           ["ssl-config", "npm:1.0.0"],\
           ["style-loader", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:4.0.0"],\
           ["stylelint", "npm:18.2.0"],\
-          ["stylelint-config-standard-scss", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:17.0.0"],\
+          ["stylelint-config-standard-scss", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:18.0.0"],\
           ["supertest", "npm:7.3.2"],\
           ["terser-webpack-plugin", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:5.6.1"],\
           ["totp-generator", "npm:2.0.1"],\
@@ -4171,12 +4171,12 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:3e6289f1c740ca1494a041bf06ff6b17a744dc5af692978699f12fb8a98fc8c195abdd4285e3d7b28f93daf5e4ee5cf5cfcf2d7c5bee564eb1512488fd8f43b6#npm:3.4.4", {\
-        "packageLocation": "./.yarn/__virtual__/@csstools-css-calc-virtual-702ec856e2/0/cache/@csstools-css-calc-npm-3.4.4-cca6d7f8f3-43fb1959b9.zip/node_modules/@csstools/css-calc/",\
+      ["virtual:31aff88a3cd5312ac5b1ab9a5e5d1c6535ed8a4a8c2acc4a0daacc2c89dd25a5a293f42a21d78137f5dddce8a12312f76002ad225494e964a178d1eb241ac967#npm:3.4.3", {\
+        "packageLocation": "./.yarn/__virtual__/@csstools-css-calc-virtual-a60c2e7ba2/0/cache/@csstools-css-calc-npm-3.4.3-768a6ef1fd-2047e7e79a.zip/node_modules/@csstools/css-calc/",\
         "packageDependencies": [\
-          ["@csstools/css-calc", "virtual:3e6289f1c740ca1494a041bf06ff6b17a744dc5af692978699f12fb8a98fc8c195abdd4285e3d7b28f93daf5e4ee5cf5cfcf2d7c5bee564eb1512488fd8f43b6#npm:3.4.4"],\
-          ["@csstools/css-parser-algorithms", "virtual:3e6289f1c740ca1494a041bf06ff6b17a744dc5af692978699f12fb8a98fc8c195abdd4285e3d7b28f93daf5e4ee5cf5cfcf2d7c5bee564eb1512488fd8f43b6#npm:4.0.3"],\
-          ["@csstools/css-tokenizer", "npm:4.0.3"],\
+          ["@csstools/css-calc", "virtual:31aff88a3cd5312ac5b1ab9a5e5d1c6535ed8a4a8c2acc4a0daacc2c89dd25a5a293f42a21d78137f5dddce8a12312f76002ad225494e964a178d1eb241ac967#npm:3.4.3"],\
+          ["@csstools/css-parser-algorithms", "virtual:31aff88a3cd5312ac5b1ab9a5e5d1c6535ed8a4a8c2acc4a0daacc2c89dd25a5a293f42a21d78137f5dddce8a12312f76002ad225494e964a178d1eb241ac967#npm:4.0.2"],\
+          ["@csstools/css-tokenizer", "npm:4.0.2"],\
           ["@types/csstools__css-parser-algorithms", null],\
           ["@types/csstools__css-tokenizer", null]\
         ],\
@@ -4188,12 +4188,12 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:6f1e2cfce67248aa00e95ae3e9b1ca752ed2842793dd5f7deac05fb2bc6d6f3cccf217cf9ec9cdb1aeb869d58430bd9d0852cbff37b17a52099895e641e78946#npm:3.4.3", {\
-        "packageLocation": "./.yarn/__virtual__/@csstools-css-calc-virtual-f30969bef2/0/cache/@csstools-css-calc-npm-3.4.3-768a6ef1fd-2047e7e79a.zip/node_modules/@csstools/css-calc/",\
+      ["virtual:3e6289f1c740ca1494a041bf06ff6b17a744dc5af692978699f12fb8a98fc8c195abdd4285e3d7b28f93daf5e4ee5cf5cfcf2d7c5bee564eb1512488fd8f43b6#npm:3.4.4", {\
+        "packageLocation": "./.yarn/__virtual__/@csstools-css-calc-virtual-702ec856e2/0/cache/@csstools-css-calc-npm-3.4.4-cca6d7f8f3-43fb1959b9.zip/node_modules/@csstools/css-calc/",\
         "packageDependencies": [\
-          ["@csstools/css-calc", "virtual:6f1e2cfce67248aa00e95ae3e9b1ca752ed2842793dd5f7deac05fb2bc6d6f3cccf217cf9ec9cdb1aeb869d58430bd9d0852cbff37b17a52099895e641e78946#npm:3.4.3"],\
-          ["@csstools/css-parser-algorithms", "virtual:6f1e2cfce67248aa00e95ae3e9b1ca752ed2842793dd5f7deac05fb2bc6d6f3cccf217cf9ec9cdb1aeb869d58430bd9d0852cbff37b17a52099895e641e78946#npm:4.0.2"],\
-          ["@csstools/css-tokenizer", "npm:4.0.2"],\
+          ["@csstools/css-calc", "virtual:3e6289f1c740ca1494a041bf06ff6b17a744dc5af692978699f12fb8a98fc8c195abdd4285e3d7b28f93daf5e4ee5cf5cfcf2d7c5bee564eb1512488fd8f43b6#npm:3.4.4"],\
+          ["@csstools/css-parser-algorithms", "virtual:3e6289f1c740ca1494a041bf06ff6b17a744dc5af692978699f12fb8a98fc8c195abdd4285e3d7b28f93daf5e4ee5cf5cfcf2d7c5bee564eb1512488fd8f43b6#npm:4.0.3"],\
+          ["@csstools/css-tokenizer", "npm:4.0.3"],\
           ["@types/csstools__css-parser-algorithms", null],\
           ["@types/csstools__css-tokenizer", null]\
         ],\
@@ -4221,11 +4221,11 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:3e6289f1c740ca1494a041bf06ff6b17a744dc5af692978699f12fb8a98fc8c195abdd4285e3d7b28f93daf5e4ee5cf5cfcf2d7c5bee564eb1512488fd8f43b6#npm:4.0.3", {\
-        "packageLocation": "./.yarn/__virtual__/@csstools-css-parser-algorithms-virtual-ab7b192a1a/0/cache/@csstools-css-parser-algorithms-npm-4.0.3-f7e00dba76-9f52e61ea2.zip/node_modules/@csstools/css-parser-algorithms/",\
+      ["virtual:31aff88a3cd5312ac5b1ab9a5e5d1c6535ed8a4a8c2acc4a0daacc2c89dd25a5a293f42a21d78137f5dddce8a12312f76002ad225494e964a178d1eb241ac967#npm:4.0.2", {\
+        "packageLocation": "./.yarn/__virtual__/@csstools-css-parser-algorithms-virtual-b70ed0feb3/0/cache/@csstools-css-parser-algorithms-npm-4.0.2-f695b34966-10ece52dea.zip/node_modules/@csstools/css-parser-algorithms/",\
         "packageDependencies": [\
-          ["@csstools/css-parser-algorithms", "virtual:3e6289f1c740ca1494a041bf06ff6b17a744dc5af692978699f12fb8a98fc8c195abdd4285e3d7b28f93daf5e4ee5cf5cfcf2d7c5bee564eb1512488fd8f43b6#npm:4.0.3"],\
-          ["@csstools/css-tokenizer", "npm:4.0.3"],\
+          ["@csstools/css-parser-algorithms", "virtual:31aff88a3cd5312ac5b1ab9a5e5d1c6535ed8a4a8c2acc4a0daacc2c89dd25a5a293f42a21d78137f5dddce8a12312f76002ad225494e964a178d1eb241ac967#npm:4.0.2"],\
+          ["@csstools/css-tokenizer", "npm:4.0.2"],\
           ["@types/csstools__css-tokenizer", null]\
         ],\
         "packagePeers": [\
@@ -4234,11 +4234,11 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:6f1e2cfce67248aa00e95ae3e9b1ca752ed2842793dd5f7deac05fb2bc6d6f3cccf217cf9ec9cdb1aeb869d58430bd9d0852cbff37b17a52099895e641e78946#npm:4.0.2", {\
-        "packageLocation": "./.yarn/__virtual__/@csstools-css-parser-algorithms-virtual-7eee5494b0/0/cache/@csstools-css-parser-algorithms-npm-4.0.2-f695b34966-10ece52dea.zip/node_modules/@csstools/css-parser-algorithms/",\
+      ["virtual:3e6289f1c740ca1494a041bf06ff6b17a744dc5af692978699f12fb8a98fc8c195abdd4285e3d7b28f93daf5e4ee5cf5cfcf2d7c5bee564eb1512488fd8f43b6#npm:4.0.3", {\
+        "packageLocation": "./.yarn/__virtual__/@csstools-css-parser-algorithms-virtual-ab7b192a1a/0/cache/@csstools-css-parser-algorithms-npm-4.0.3-f7e00dba76-9f52e61ea2.zip/node_modules/@csstools/css-parser-algorithms/",\
         "packageDependencies": [\
-          ["@csstools/css-parser-algorithms", "virtual:6f1e2cfce67248aa00e95ae3e9b1ca752ed2842793dd5f7deac05fb2bc6d6f3cccf217cf9ec9cdb1aeb869d58430bd9d0852cbff37b17a52099895e641e78946#npm:4.0.2"],\
-          ["@csstools/css-tokenizer", "npm:4.0.2"],\
+          ["@csstools/css-parser-algorithms", "virtual:3e6289f1c740ca1494a041bf06ff6b17a744dc5af692978699f12fb8a98fc8c195abdd4285e3d7b28f93daf5e4ee5cf5cfcf2d7c5bee564eb1512488fd8f43b6#npm:4.0.3"],\
+          ["@csstools/css-tokenizer", "npm:4.0.3"],\
           ["@types/csstools__css-tokenizer", null]\
         ],\
         "packagePeers": [\
@@ -4263,10 +4263,10 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:3e6289f1c740ca1494a041bf06ff6b17a744dc5af692978699f12fb8a98fc8c195abdd4285e3d7b28f93daf5e4ee5cf5cfcf2d7c5bee564eb1512488fd8f43b6#npm:1.1.17", {\
-        "packageLocation": "./.yarn/__virtual__/@csstools-css-syntax-patches-for-csstree-virtual-8529fd31f0/0/cache/@csstools-css-syntax-patches-for-csstree-npm-1.1.17-1d98a3e593-10103db42c.zip/node_modules/@csstools/css-syntax-patches-for-csstree/",\
+      ["virtual:31aff88a3cd5312ac5b1ab9a5e5d1c6535ed8a4a8c2acc4a0daacc2c89dd25a5a293f42a21d78137f5dddce8a12312f76002ad225494e964a178d1eb241ac967#npm:1.1.15", {\
+        "packageLocation": "./.yarn/__virtual__/@csstools-css-syntax-patches-for-csstree-virtual-2eb0c7f20e/0/cache/@csstools-css-syntax-patches-for-csstree-npm-1.1.15-2e8239f15f-c955c7072c.zip/node_modules/@csstools/css-syntax-patches-for-csstree/",\
         "packageDependencies": [\
-          ["@csstools/css-syntax-patches-for-csstree", "virtual:3e6289f1c740ca1494a041bf06ff6b17a744dc5af692978699f12fb8a98fc8c195abdd4285e3d7b28f93daf5e4ee5cf5cfcf2d7c5bee564eb1512488fd8f43b6#npm:1.1.17"],\
+          ["@csstools/css-syntax-patches-for-csstree", "virtual:31aff88a3cd5312ac5b1ab9a5e5d1c6535ed8a4a8c2acc4a0daacc2c89dd25a5a293f42a21d78137f5dddce8a12312f76002ad225494e964a178d1eb241ac967#npm:1.1.15"],\
           ["@types/css-tree", null],\
           ["css-tree", "npm:3.2.1"]\
         ],\
@@ -4276,10 +4276,10 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["virtual:6f1e2cfce67248aa00e95ae3e9b1ca752ed2842793dd5f7deac05fb2bc6d6f3cccf217cf9ec9cdb1aeb869d58430bd9d0852cbff37b17a52099895e641e78946#npm:1.1.15", {\
-        "packageLocation": "./.yarn/__virtual__/@csstools-css-syntax-patches-for-csstree-virtual-0f1f6bd5f7/0/cache/@csstools-css-syntax-patches-for-csstree-npm-1.1.15-2e8239f15f-c955c7072c.zip/node_modules/@csstools/css-syntax-patches-for-csstree/",\
+      ["virtual:3e6289f1c740ca1494a041bf06ff6b17a744dc5af692978699f12fb8a98fc8c195abdd4285e3d7b28f93daf5e4ee5cf5cfcf2d7c5bee564eb1512488fd8f43b6#npm:1.1.17", {\
+        "packageLocation": "./.yarn/__virtual__/@csstools-css-syntax-patches-for-csstree-virtual-8529fd31f0/0/cache/@csstools-css-syntax-patches-for-csstree-npm-1.1.17-1d98a3e593-10103db42c.zip/node_modules/@csstools/css-syntax-patches-for-csstree/",\
         "packageDependencies": [\
-          ["@csstools/css-syntax-patches-for-csstree", "virtual:6f1e2cfce67248aa00e95ae3e9b1ca752ed2842793dd5f7deac05fb2bc6d6f3cccf217cf9ec9cdb1aeb869d58430bd9d0852cbff37b17a52099895e641e78946#npm:1.1.15"],\
+          ["@csstools/css-syntax-patches-for-csstree", "virtual:3e6289f1c740ca1494a041bf06ff6b17a744dc5af692978699f12fb8a98fc8c195abdd4285e3d7b28f93daf5e4ee5cf5cfcf2d7c5bee564eb1512488fd8f43b6#npm:1.1.17"],\
           ["@types/css-tree", null],\
           ["css-tree", "npm:3.2.1"]\
         ],\
@@ -13808,7 +13808,7 @@ const RAW_RUNTIME_STATE =
           ["ssl-config", "npm:1.0.0"],\
           ["style-loader", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:4.0.0"],\
           ["stylelint", "npm:18.2.0"],\
-          ["stylelint-config-standard-scss", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:17.0.0"],\
+          ["stylelint-config-standard-scss", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:18.0.0"],\
           ["supertest", "npm:7.3.2"],\
           ["terser-webpack-plugin", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:5.6.1"],\
           ["totp-generator", "npm:2.0.1"],\
@@ -15647,12 +15647,12 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:b950dc263041e7b0cb90c63e9988223376874663baa7d7b53b6f7cf04a7708e61819abd948b5c14e4fcc749057af0ecf183223beb93de220efd68016e2bf118a#npm:4.0.9", {\
-        "packageLocation": "./.yarn/__virtual__/postcss-scss-virtual-8da390a610/0/cache/postcss-scss-npm-4.0.9-b492c55307-d191c77134.zip/node_modules/postcss-scss/",\
+      ["virtual:8cd3654c86e96cb5480c01f64b67b1446e6f95b9f809edfb56814067fab255ca65c61f5f695cbb0e330cca08030e515586af7b08c151b0f58ca377c97d27145a#npm:4.0.9", {\
+        "packageLocation": "./.yarn/__virtual__/postcss-scss-virtual-4f01385984/0/cache/postcss-scss-npm-4.0.9-b492c55307-d191c77134.zip/node_modules/postcss-scss/",\
         "packageDependencies": [\
           ["@types/postcss", null],\
           ["postcss", "npm:8.5.35"],\
-          ["postcss-scss", "virtual:b950dc263041e7b0cb90c63e9988223376874663baa7d7b53b6f7cf04a7708e61819abd948b5c14e4fcc749057af0ecf183223beb93de220efd68016e2bf118a#npm:4.0.9"]\
+          ["postcss-scss", "virtual:8cd3654c86e96cb5480c01f64b67b1446e6f95b9f809edfb56814067fab255ca65c61f5f695cbb0e330cca08030e515586af7b08c151b0f58ca377c97d27145a#npm:4.0.9"]\
         ],\
         "packagePeers": [\
           "@types/postcss",\
@@ -17003,19 +17003,19 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["stylelint-config-recommended", [\
-      ["npm:18.0.0", {\
-        "packageLocation": "./.yarn/cache/stylelint-config-recommended-npm-18.0.0-1a85c81611-7fadaca52b.zip/node_modules/stylelint-config-recommended/",\
+      ["npm:19.1.0", {\
+        "packageLocation": "./.yarn/cache/stylelint-config-recommended-npm-19.1.0-60bf2d0e1b-e90d837e73.zip/node_modules/stylelint-config-recommended/",\
         "packageDependencies": [\
-          ["stylelint-config-recommended", "npm:18.0.0"]\
+          ["stylelint-config-recommended", "npm:19.1.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:b950dc263041e7b0cb90c63e9988223376874663baa7d7b53b6f7cf04a7708e61819abd948b5c14e4fcc749057af0ecf183223beb93de220efd68016e2bf118a#npm:18.0.0", {\
-        "packageLocation": "./.yarn/__virtual__/stylelint-config-recommended-virtual-22c1fedee2/0/cache/stylelint-config-recommended-npm-18.0.0-1a85c81611-7fadaca52b.zip/node_modules/stylelint-config-recommended/",\
+      ["virtual:8cd3654c86e96cb5480c01f64b67b1446e6f95b9f809edfb56814067fab255ca65c61f5f695cbb0e330cca08030e515586af7b08c151b0f58ca377c97d27145a#npm:19.1.0", {\
+        "packageLocation": "./.yarn/__virtual__/stylelint-config-recommended-virtual-9ec0cb4c6a/0/cache/stylelint-config-recommended-npm-19.1.0-60bf2d0e1b-e90d837e73.zip/node_modules/stylelint-config-recommended/",\
         "packageDependencies": [\
           ["@types/stylelint", null],\
           ["stylelint", "npm:18.2.0"],\
-          ["stylelint-config-recommended", "virtual:b950dc263041e7b0cb90c63e9988223376874663baa7d7b53b6f7cf04a7708e61819abd948b5c14e4fcc749057af0ecf183223beb93de220efd68016e2bf118a#npm:18.0.0"]\
+          ["stylelint-config-recommended", "virtual:8cd3654c86e96cb5480c01f64b67b1446e6f95b9f809edfb56814067fab255ca65c61f5f695cbb0e330cca08030e515586af7b08c151b0f58ca377c97d27145a#npm:19.1.0"]\
         ],\
         "packagePeers": [\
           "@types/stylelint",\
@@ -17025,24 +17025,24 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["stylelint-config-recommended-scss", [\
-      ["npm:17.0.1", {\
-        "packageLocation": "./.yarn/cache/stylelint-config-recommended-scss-npm-17.0.1-a48c6d42b0-633b072376.zip/node_modules/stylelint-config-recommended-scss/",\
+      ["npm:18.0.0", {\
+        "packageLocation": "./.yarn/cache/stylelint-config-recommended-scss-npm-18.0.0-c42b201300-a3a4cad8fe.zip/node_modules/stylelint-config-recommended-scss/",\
         "packageDependencies": [\
-          ["stylelint-config-recommended-scss", "npm:17.0.1"]\
+          ["stylelint-config-recommended-scss", "npm:18.0.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:22d8b91e74b1e9815e87a9826effe415d686b19338bc604a37c5585399d0268780644284611676a052b1151e79ea0a03bea98cecbd0f082171ea0ea795ddef92#npm:17.0.1", {\
-        "packageLocation": "./.yarn/__virtual__/stylelint-config-recommended-scss-virtual-b950dc2630/0/cache/stylelint-config-recommended-scss-npm-17.0.1-a48c6d42b0-633b072376.zip/node_modules/stylelint-config-recommended-scss/",\
+      ["virtual:27111e3c51e6fa61d14f25af518ce57d746ed3df981c9fecf1798d6cf31bea73cf46dab7fcd0ad3b7d433d9eb8277eb98337963ff5db1b3ef5acf5c69537255f#npm:18.0.0", {\
+        "packageLocation": "./.yarn/__virtual__/stylelint-config-recommended-scss-virtual-8cd3654c86/0/cache/stylelint-config-recommended-scss-npm-18.0.0-c42b201300-a3a4cad8fe.zip/node_modules/stylelint-config-recommended-scss/",\
         "packageDependencies": [\
           ["@types/postcss", null],\
           ["@types/stylelint", null],\
           ["postcss", "npm:8.5.35"],\
-          ["postcss-scss", "virtual:b950dc263041e7b0cb90c63e9988223376874663baa7d7b53b6f7cf04a7708e61819abd948b5c14e4fcc749057af0ecf183223beb93de220efd68016e2bf118a#npm:4.0.9"],\
+          ["postcss-scss", "virtual:8cd3654c86e96cb5480c01f64b67b1446e6f95b9f809edfb56814067fab255ca65c61f5f695cbb0e330cca08030e515586af7b08c151b0f58ca377c97d27145a#npm:4.0.9"],\
           ["stylelint", "npm:18.2.0"],\
-          ["stylelint-config-recommended", "virtual:b950dc263041e7b0cb90c63e9988223376874663baa7d7b53b6f7cf04a7708e61819abd948b5c14e4fcc749057af0ecf183223beb93de220efd68016e2bf118a#npm:18.0.0"],\
-          ["stylelint-config-recommended-scss", "virtual:22d8b91e74b1e9815e87a9826effe415d686b19338bc604a37c5585399d0268780644284611676a052b1151e79ea0a03bea98cecbd0f082171ea0ea795ddef92#npm:17.0.1"],\
-          ["stylelint-scss", "virtual:b950dc263041e7b0cb90c63e9988223376874663baa7d7b53b6f7cf04a7708e61819abd948b5c14e4fcc749057af0ecf183223beb93de220efd68016e2bf118a#npm:7.4.0"]\
+          ["stylelint-config-recommended", "virtual:8cd3654c86e96cb5480c01f64b67b1446e6f95b9f809edfb56814067fab255ca65c61f5f695cbb0e330cca08030e515586af7b08c151b0f58ca377c97d27145a#npm:19.1.0"],\
+          ["stylelint-config-recommended-scss", "virtual:27111e3c51e6fa61d14f25af518ce57d746ed3df981c9fecf1798d6cf31bea73cf46dab7fcd0ad3b7d433d9eb8277eb98337963ff5db1b3ef5acf5c69537255f#npm:18.0.0"],\
+          ["stylelint-scss", "virtual:8cd3654c86e96cb5480c01f64b67b1446e6f95b9f809edfb56814067fab255ca65c61f5f695cbb0e330cca08030e515586af7b08c151b0f58ca377c97d27145a#npm:7.5.0"]\
         ],\
         "packagePeers": [\
           "@types/postcss",\
@@ -17054,20 +17054,20 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["stylelint-config-standard", [\
-      ["npm:40.0.0", {\
-        "packageLocation": "./.yarn/cache/stylelint-config-standard-npm-40.0.0-f0a3f5f228-837a4443ff.zip/node_modules/stylelint-config-standard/",\
+      ["npm:41.1.0", {\
+        "packageLocation": "./.yarn/cache/stylelint-config-standard-npm-41.1.0-0143222c82-0a798b4a11.zip/node_modules/stylelint-config-standard/",\
         "packageDependencies": [\
-          ["stylelint-config-standard", "npm:40.0.0"]\
+          ["stylelint-config-standard", "npm:41.1.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:22d8b91e74b1e9815e87a9826effe415d686b19338bc604a37c5585399d0268780644284611676a052b1151e79ea0a03bea98cecbd0f082171ea0ea795ddef92#npm:40.0.0", {\
-        "packageLocation": "./.yarn/__virtual__/stylelint-config-standard-virtual-bc82111bcf/0/cache/stylelint-config-standard-npm-40.0.0-f0a3f5f228-837a4443ff.zip/node_modules/stylelint-config-standard/",\
+      ["virtual:27111e3c51e6fa61d14f25af518ce57d746ed3df981c9fecf1798d6cf31bea73cf46dab7fcd0ad3b7d433d9eb8277eb98337963ff5db1b3ef5acf5c69537255f#npm:41.1.0", {\
+        "packageLocation": "./.yarn/__virtual__/stylelint-config-standard-virtual-0bf192ed3d/0/cache/stylelint-config-standard-npm-41.1.0-0143222c82-0a798b4a11.zip/node_modules/stylelint-config-standard/",\
         "packageDependencies": [\
           ["@types/stylelint", null],\
           ["stylelint", "npm:18.2.0"],\
-          ["stylelint-config-recommended", "virtual:b950dc263041e7b0cb90c63e9988223376874663baa7d7b53b6f7cf04a7708e61819abd948b5c14e4fcc749057af0ecf183223beb93de220efd68016e2bf118a#npm:18.0.0"],\
-          ["stylelint-config-standard", "virtual:22d8b91e74b1e9815e87a9826effe415d686b19338bc604a37c5585399d0268780644284611676a052b1151e79ea0a03bea98cecbd0f082171ea0ea795ddef92#npm:40.0.0"]\
+          ["stylelint-config-recommended", "virtual:8cd3654c86e96cb5480c01f64b67b1446e6f95b9f809edfb56814067fab255ca65c61f5f695cbb0e330cca08030e515586af7b08c151b0f58ca377c97d27145a#npm:19.1.0"],\
+          ["stylelint-config-standard", "virtual:27111e3c51e6fa61d14f25af518ce57d746ed3df981c9fecf1798d6cf31bea73cf46dab7fcd0ad3b7d433d9eb8277eb98337963ff5db1b3ef5acf5c69537255f#npm:41.1.0"]\
         ],\
         "packagePeers": [\
           "@types/stylelint",\
@@ -17077,23 +17077,23 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["stylelint-config-standard-scss", [\
-      ["npm:17.0.0", {\
-        "packageLocation": "./.yarn/cache/stylelint-config-standard-scss-npm-17.0.0-30ed143313-0d8ab178f3.zip/node_modules/stylelint-config-standard-scss/",\
+      ["npm:18.0.0", {\
+        "packageLocation": "./.yarn/cache/stylelint-config-standard-scss-npm-18.0.0-813300d17d-d0f3c71ec6.zip/node_modules/stylelint-config-standard-scss/",\
         "packageDependencies": [\
-          ["stylelint-config-standard-scss", "npm:17.0.0"]\
+          ["stylelint-config-standard-scss", "npm:18.0.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:17.0.0", {\
-        "packageLocation": "./.yarn/__virtual__/stylelint-config-standard-scss-virtual-22d8b91e74/0/cache/stylelint-config-standard-scss-npm-17.0.0-30ed143313-0d8ab178f3.zip/node_modules/stylelint-config-standard-scss/",\
+      ["virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:18.0.0", {\
+        "packageLocation": "./.yarn/__virtual__/stylelint-config-standard-scss-virtual-27111e3c51/0/cache/stylelint-config-standard-scss-npm-18.0.0-813300d17d-d0f3c71ec6.zip/node_modules/stylelint-config-standard-scss/",\
         "packageDependencies": [\
           ["@types/postcss", null],\
           ["@types/stylelint", null],\
           ["postcss", "npm:8.5.35"],\
           ["stylelint", "npm:18.2.0"],\
-          ["stylelint-config-recommended-scss", "virtual:22d8b91e74b1e9815e87a9826effe415d686b19338bc604a37c5585399d0268780644284611676a052b1151e79ea0a03bea98cecbd0f082171ea0ea795ddef92#npm:17.0.1"],\
-          ["stylelint-config-standard", "virtual:22d8b91e74b1e9815e87a9826effe415d686b19338bc604a37c5585399d0268780644284611676a052b1151e79ea0a03bea98cecbd0f082171ea0ea795ddef92#npm:40.0.0"],\
-          ["stylelint-config-standard-scss", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:17.0.0"]\
+          ["stylelint-config-recommended-scss", "virtual:27111e3c51e6fa61d14f25af518ce57d746ed3df981c9fecf1798d6cf31bea73cf46dab7fcd0ad3b7d433d9eb8277eb98337963ff5db1b3ef5acf5c69537255f#npm:18.0.0"],\
+          ["stylelint-config-standard", "virtual:27111e3c51e6fa61d14f25af518ce57d746ed3df981c9fecf1798d6cf31bea73cf46dab7fcd0ad3b7d433d9eb8277eb98337963ff5db1b3ef5acf5c69537255f#npm:41.1.0"],\
+          ["stylelint-config-standard-scss", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:18.0.0"]\
         ],\
         "packagePeers": [\
           "@types/postcss",\
@@ -17105,19 +17105,19 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["stylelint-scss", [\
-      ["npm:7.4.0", {\
-        "packageLocation": "./.yarn/cache/stylelint-scss-npm-7.4.0-fc94860ecd-e669fb0235.zip/node_modules/stylelint-scss/",\
+      ["npm:7.5.0", {\
+        "packageLocation": "./.yarn/cache/stylelint-scss-npm-7.5.0-5bc12decd5-e9f2e806fb.zip/node_modules/stylelint-scss/",\
         "packageDependencies": [\
-          ["stylelint-scss", "npm:7.4.0"]\
+          ["stylelint-scss", "npm:7.5.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:b950dc263041e7b0cb90c63e9988223376874663baa7d7b53b6f7cf04a7708e61819abd948b5c14e4fcc749057af0ecf183223beb93de220efd68016e2bf118a#npm:7.4.0", {\
-        "packageLocation": "./.yarn/__virtual__/stylelint-scss-virtual-6f1e2cfce6/0/cache/stylelint-scss-npm-7.4.0-fc94860ecd-e669fb0235.zip/node_modules/stylelint-scss/",\
+      ["virtual:8cd3654c86e96cb5480c01f64b67b1446e6f95b9f809edfb56814067fab255ca65c61f5f695cbb0e330cca08030e515586af7b08c151b0f58ca377c97d27145a#npm:7.5.0", {\
+        "packageLocation": "./.yarn/__virtual__/stylelint-scss-virtual-31aff88a3c/0/cache/stylelint-scss-npm-7.5.0-5bc12decd5-e9f2e806fb.zip/node_modules/stylelint-scss/",\
         "packageDependencies": [\
-          ["@csstools/css-calc", "virtual:6f1e2cfce67248aa00e95ae3e9b1ca752ed2842793dd5f7deac05fb2bc6d6f3cccf217cf9ec9cdb1aeb869d58430bd9d0852cbff37b17a52099895e641e78946#npm:3.4.3"],\
-          ["@csstools/css-parser-algorithms", "virtual:6f1e2cfce67248aa00e95ae3e9b1ca752ed2842793dd5f7deac05fb2bc6d6f3cccf217cf9ec9cdb1aeb869d58430bd9d0852cbff37b17a52099895e641e78946#npm:4.0.2"],\
-          ["@csstools/css-syntax-patches-for-csstree", "virtual:6f1e2cfce67248aa00e95ae3e9b1ca752ed2842793dd5f7deac05fb2bc6d6f3cccf217cf9ec9cdb1aeb869d58430bd9d0852cbff37b17a52099895e641e78946#npm:1.1.15"],\
+          ["@csstools/css-calc", "virtual:31aff88a3cd5312ac5b1ab9a5e5d1c6535ed8a4a8c2acc4a0daacc2c89dd25a5a293f42a21d78137f5dddce8a12312f76002ad225494e964a178d1eb241ac967#npm:3.4.3"],\
+          ["@csstools/css-parser-algorithms", "virtual:31aff88a3cd5312ac5b1ab9a5e5d1c6535ed8a4a8c2acc4a0daacc2c89dd25a5a293f42a21d78137f5dddce8a12312f76002ad225494e964a178d1eb241ac967#npm:4.0.2"],\
+          ["@csstools/css-syntax-patches-for-csstree", "virtual:31aff88a3cd5312ac5b1ab9a5e5d1c6535ed8a4a8c2acc4a0daacc2c89dd25a5a293f42a21d78137f5dddce8a12312f76002ad225494e964a178d1eb241ac967#npm:1.1.15"],\
           ["@csstools/css-tokenizer", "npm:4.0.2"],\
           ["@types/stylelint", null],\
           ["css-tree", "npm:3.2.1"],\
@@ -17128,7 +17128,7 @@ const RAW_RUNTIME_STATE =
           ["postcss-selector-parser", "npm:7.1.7"],\
           ["postcss-value-parser", "npm:4.2.0"],\
           ["stylelint", "npm:18.2.0"],\
-          ["stylelint-scss", "virtual:b950dc263041e7b0cb90c63e9988223376874663baa7d7b53b6f7cf04a7708e61819abd948b5c14e4fcc749057af0ecf183223beb93de220efd68016e2bf118a#npm:7.4.0"]\
+          ["stylelint-scss", "virtual:8cd3654c86e96cb5480c01f64b67b1446e6f95b9f809edfb56814067fab255ca65c61f5f695cbb0e330cca08030e515586af7b08c151b0f58ca377c97d27145a#npm:7.5.0"]\
         ],\
         "packagePeers": [\
           "@types/stylelint",\
