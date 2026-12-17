@@ -63,7 +63,7 @@ const RAW_RUNTIME_STATE =
           ["@typescript-eslint/parser", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:8.76.0"],\
           ["accessible-autocomplete", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:3.0.2"],\
           ["autobind-decorator", "npm:2.4.0"],\
-          ["awilix", "npm:13.0.7"],\
+          ["awilix", "npm:14.0.2"],\
           ["babel-loader", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:10.1.1"],\
           ["chai", "npm:6.3.0"],\
           ["chai-as-promised", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:8.0.2"],\
@@ -8812,10 +8812,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["awilix", [\
-      ["npm:13.0.7", {\
-        "packageLocation": "./.yarn/cache/awilix-npm-13.0.7-912dc67d1a-5a60cd6b3e.zip/node_modules/awilix/",\
+      ["npm:14.0.2", {\
+        "packageLocation": "./.yarn/cache/awilix-npm-14.0.2-9b3ea32a87-1737c4aab9.zip/node_modules/awilix/",\
         "packageDependencies": [\
-          ["awilix", "npm:13.0.7"],\
+          ["awilix", "npm:14.0.2"],\
           ["fast-glob", "npm:3.3.3"]\
         ],\
         "linkType": "HARD"\
@@ -13811,7 +13811,7 @@ const RAW_RUNTIME_STATE =
           ["@typescript-eslint/parser", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:8.76.0"],\
           ["accessible-autocomplete", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:3.0.2"],\
           ["autobind-decorator", "npm:2.4.0"],\
-          ["awilix", "npm:13.0.7"],\
+          ["awilix", "npm:14.0.2"],\
           ["babel-loader", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:10.1.1"],\
           ["chai", "npm:6.3.0"],\
           ["chai-as-promised", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:8.0.2"],\
