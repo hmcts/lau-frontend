@@ -134,7 +134,7 @@
     "ssl-config": "^1.0.0",
     "style-loader": "^4.0.0",
     "stylelint": "^17.0.0",
-    "stylelint-config-standard-scss": "^17.0.0",
+    "stylelint-config-standard-scss": "^18.0.0",
     "supertest": "^7.0.0",
     "ts-jest": "^29.0.3",
     "ts-loader": "^9.5.0",
