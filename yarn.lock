@@ -5948,12 +5948,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"awilix@npm:^13.0.0":
-  version: 13.0.7
-  resolution: "awilix@npm:13.0.7"
+"awilix@npm:^14.0.0":
+  version: 14.0.2
+  resolution: "awilix@npm:14.0.2"
   dependencies:
     fast-glob: "npm:^3.3.3"
-  checksum: 10/5a60cd6b3ead9fe56ba2cc970624b71e427bfca6dab9f9bbddf6f75e1c435df4482623adddb80708240d4def4b5a7060712a96a5ae6c52e7bf17baac65c3f967
+  checksum: 10/1737c4aab9e410efb6e78d3f63f7a00f4f16b634ab63420691b56f6ee235f80c9cad7f168e5473957614d52af3cdbc6cffd4422fcfa351a3754ec2cec75a188b
   languageName: node
   linkType: hard
 
@@ -10146,7 +10146,7 @@ __metadata:
     "@typescript-eslint/parser": "npm:^8.0.0"
     accessible-autocomplete: "npm:^3.0.0"
     autobind-decorator: "npm:^2.4.0"
-    awilix: "npm:^13.0.0"
+    awilix: "npm:^14.0.0"
     babel-loader: "npm:^10.0.0"
     chai: "npm:^6.0.0"
     chai-as-promised: "npm:^8.0.0"
