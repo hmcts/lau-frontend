@@ -71,7 +71,7 @@ const RAW_RUNTIME_STATE =
           ["codeceptjs", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:4.2.10"],\
           ["compression", "npm:1.8.2"],\
           ["config", "npm:4.4.2"],\
-          ["connect-redis", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:10.0.0"],\
+          ["connect-redis", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:11.0.0"],\
           ["cookie-parser", "npm:1.4.7"],\
           ["copy-webpack-plugin", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:14.0.0"],\
           ["csrf-sync", "npm:4.2.1"],\
@@ -9964,19 +9964,19 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["connect-redis", [\
-      ["npm:10.0.0", {\
-        "packageLocation": "./.yarn/cache/connect-redis-npm-10.0.0-4257aba792-6263130357.zip/node_modules/connect-redis/",\
+      ["npm:11.0.0", {\
+        "packageLocation": "./.yarn/cache/connect-redis-npm-11.0.0-5b50237b23-da8ffe0377.zip/node_modules/connect-redis/",\
         "packageDependencies": [\
-          ["connect-redis", "npm:10.0.0"]\
+          ["connect-redis", "npm:11.0.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:10.0.0", {\
-        "packageLocation": "./.yarn/__virtual__/connect-redis-virtual-8f50e71097/0/cache/connect-redis-npm-10.0.0-4257aba792-6263130357.zip/node_modules/connect-redis/",\
+      ["virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:11.0.0", {\
+        "packageLocation": "./.yarn/__virtual__/connect-redis-virtual-3b3f67c0d5/0/cache/connect-redis-npm-11.0.0-5b50237b23-da8ffe0377.zip/node_modules/connect-redis/",\
         "packageDependencies": [\
           ["@types/express-session", "npm:1.19.0"],\
           ["@types/redis", null],\
-          ["connect-redis", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:10.0.0"],\
+          ["connect-redis", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:11.0.0"],\
           ["express-session", "npm:1.19.0"],\
           ["redis", "npm:6.4.0"]\
         ],\
@@ -13764,7 +13764,7 @@ const RAW_RUNTIME_STATE =
           ["codeceptjs", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:4.2.10"],\
           ["compression", "npm:1.8.2"],\
           ["config", "npm:4.4.2"],\
-          ["connect-redis", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:10.0.0"],\
+          ["connect-redis", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:11.0.0"],\
           ["cookie-parser", "npm:1.4.7"],\
           ["copy-webpack-plugin", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:14.0.0"],\
           ["csrf-sync", "npm:4.2.1"],\
