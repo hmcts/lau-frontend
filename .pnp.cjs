@@ -6021,7 +6021,7 @@ const RAW_RUNTIME_STATE =
           ["ajv-formats", "virtual:5b525d1ab20118aa6073339ca07690337558811ead0922c4b3b37561924fabe513a3a6c7090fed191926c78dccd11d66d847e5efe755f832626b043d48715bd5#npm:3.0.1"],\
           ["content-type", "npm:1.0.5"],\
           ["cors", "npm:2.8.6"],\
-          ["cross-spawn", "npm:7.1.2"],\
+          ["cross-spawn", "npm:8.0.0"],\
           ["eventsource", "npm:3.0.7"],\
           ["eventsource-parser", "npm:3.1.1"],\
           ["express", "npm:5.3.0"],\
@@ -9730,7 +9730,7 @@ const RAW_RUNTIME_STATE =
           ["chokidar", "npm:5.0.0"],\
           ["codeceptjs", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:4.2.10"],\
           ["commander", "npm:15.0.0"],\
-          ["cross-spawn", "npm:7.1.2"],\
+          ["cross-spawn", "npm:8.0.0"],\
           ["css-to-xpath", "npm:0.1.0"],\
           ["csstoxpath", "npm:1.6.0"],\
           ["envinfo", "npm:7.21.0"],\
@@ -10143,13 +10143,12 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["cross-spawn", [\
-      ["npm:7.1.2", {\
-        "packageLocation": "./.yarn/cache/cross-spawn-npm-7.1.2-245e411f90-04a29c96a6.zip/node_modules/cross-spawn/",\
+      ["npm:8.0.0", {\
+        "packageLocation": "./.yarn/cache/cross-spawn-npm-8.0.0-b23efaa98a-2dd382a9a2.zip/node_modules/cross-spawn/",\
         "packageDependencies": [\
-          ["cross-spawn", "npm:7.1.2"],\
-          ["path-key", "npm:3.1.1"],\
-          ["shebang-command", "npm:2.0.0"],\
-          ["which", "npm:2.0.2"]\
+          ["cross-spawn", "npm:8.0.0"],\
+          ["path-key", "npm:4.0.0"],\
+          ["shebang-command", "npm:2.0.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -11051,7 +11050,7 @@ const RAW_RUNTIME_STATE =
           ["@types/estree", "npm:1.0.9"],\
           ["@types/jiti", null],\
           ["ajv", "npm:6.15.0"],\
-          ["cross-spawn", "npm:7.1.2"],\
+          ["cross-spawn", "npm:8.0.0"],\
           ["debug", "virtual:643ed7cc338bcf145a82d8b05b3bef6bcf150ca545df386225596f10ce53cc90b88b3ca83e348ade1ccea5f3f8e76c92d2f0e2ba544da60d40aff9921c56872d#npm:4.4.3"],\
           ["escape-string-regexp", "npm:4.0.0"],\
           ["eslint", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:10.17.0"],\
@@ -11253,7 +11252,7 @@ const RAW_RUNTIME_STATE =
       ["npm:5.1.1", {\
         "packageLocation": "./.yarn/cache/execa-npm-5.1.1-191347acf5-8ada91f2d7.zip/node_modules/execa/",\
         "packageDependencies": [\
-          ["cross-spawn", "npm:7.1.2"],\
+          ["cross-spawn", "npm:8.0.0"],\
           ["execa", "npm:5.1.1"],\
           ["get-stream", "npm:6.0.1"],\
           ["human-signals", "npm:2.1.0"],\
@@ -11270,7 +11269,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/execa-npm-9.6.1-3063f33aba-d0f7a21851.zip/node_modules/execa/",\
         "packageDependencies": [\
           ["@sindresorhus/merge-streams", "npm:4.0.0"],\
-          ["cross-spawn", "npm:7.1.2"],\
+          ["cross-spawn", "npm:8.0.0"],\
           ["execa", "npm:9.6.1"],\
           ["figures", "npm:6.1.0"],\
           ["get-stream", "npm:9.0.1"],\
@@ -11723,7 +11722,7 @@ const RAW_RUNTIME_STATE =
       ["npm:3.3.1", {\
         "packageLocation": "./.yarn/cache/foreground-child-npm-3.3.1-b7775fda04-427b33f997.zip/node_modules/foreground-child/",\
         "packageDependencies": [\
-          ["cross-spawn", "npm:7.1.2"],\
+          ["cross-spawn", "npm:8.0.0"],\
           ["foreground-child", "npm:3.3.1"],\
           ["signal-exit", "npm:4.1.0"]\
         ],\
@@ -12796,13 +12795,6 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["isexe", [\
-      ["npm:2.0.0", {\
-        "packageLocation": "./.yarn/cache/isexe-npm-2.0.0-b58870bd2e-7c9f715c03.zip/node_modules/isexe/",\
-        "packageDependencies": [\
-          ["isexe", "npm:2.0.0"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
       ["npm:4.0.0", {\
         "packageLocation": "./.yarn/cache/isexe-npm-4.0.0-588229ad74-2ead327ef5.zip/node_modules/isexe/",\
         "packageDependencies": [\
@@ -18323,14 +18315,6 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["which", [\
-      ["npm:2.0.2", {\
-        "packageLocation": "./.yarn/cache/which-npm-2.0.2-320ddf72f7-4782f8a1d6.zip/node_modules/which/",\
-        "packageDependencies": [\
-          ["isexe", "npm:2.0.0"],\
-          ["which", "npm:2.0.2"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
       ["npm:7.0.0", {\
         "packageLocation": "./.yarn/cache/which-npm-7.0.0-638dd00e77-913a43ac10.zip/node_modules/which/",\
         "packageDependencies": [\
