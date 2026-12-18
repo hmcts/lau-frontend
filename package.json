@@ -107,7 +107,7 @@
     "babel-loader": "^10.0.0",
     "chai": "^6.0.0",
     "chai-as-promised": "^8.0.0",
-    "chokidar": "^3.3.0",
+    "chokidar": "^6.0.0",
     "codeceptjs": "^4.2.6",
     "copy-webpack-plugin": "^14.0.0",
     "css-loader": "^7.0.0",

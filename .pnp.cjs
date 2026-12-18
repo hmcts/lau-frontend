@@ -67,7 +67,7 @@ const RAW_RUNTIME_STATE =
           ["babel-loader", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:10.1.1"],\
           ["chai", "npm:6.3.0"],\
           ["chai-as-promised", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:8.0.2"],\
-          ["chokidar", "npm:3.6.0"],\
+          ["chokidar", "npm:6.0.1"],\
           ["codeceptjs", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:4.2.10"],\
           ["compression", "npm:1.8.2"],\
           ["config", "npm:4.4.2"],\
@@ -9542,6 +9542,14 @@ const RAW_RUNTIME_STATE =
           ["readdirp", "npm:5.1.1"]\
         ],\
         "linkType": "HARD"\
+      }],\
+      ["npm:6.0.1", {\
+        "packageLocation": "./.yarn/cache/chokidar-npm-6.0.1-7e0b401199-5a787e75db.zip/node_modules/chokidar/",\
+        "packageDependencies": [\
+          ["chokidar", "npm:6.0.1"],\
+          ["readdirp", "npm:5.1.1"]\
+        ],\
+        "linkType": "HARD"\
       }]\
     ]],\
     ["chrome-trace-event", [\
@@ -13760,7 +13768,7 @@ const RAW_RUNTIME_STATE =
           ["babel-loader", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:10.1.1"],\
           ["chai", "npm:6.3.0"],\
           ["chai-as-promised", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:8.0.2"],\
-          ["chokidar", "npm:3.6.0"],\
+          ["chokidar", "npm:6.0.1"],\
           ["codeceptjs", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:4.2.10"],\
           ["compression", "npm:1.8.2"],\
           ["config", "npm:4.4.2"],\
@@ -14974,7 +14982,7 @@ const RAW_RUNTIME_STATE =
           ["@types/chokidar", null],\
           ["a-sync-waterfall", "npm:1.0.1"],\
           ["asap", "npm:2.0.6"],\
-          ["chokidar", "npm:3.6.0"],\
+          ["chokidar", "npm:6.0.1"],\
           ["commander", "npm:5.1.0"],\
           ["nunjucks", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:3.2.4"]\
         ],\
