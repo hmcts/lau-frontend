@@ -146,7 +146,6 @@
     "yarn-audit-fix": "^11.0.0"
   },
   "resolutions": {
-    "@azure/msal-node@npm:^6.0.0": "npm:@azure/msal-node@7.2.4",
-    "cross-spawn": "8.0.0"
+    "@azure/msal-node@npm:^6.0.0": "npm:@azure/msal-node@7.2.4"
   }
 }
