@@ -44,7 +44,6 @@ const RAW_RUNTIME_STATE =
           ["@opentelemetry/semantic-conventions", "npm:1.45.0"],\
           ["@stryker-mutator/core", "npm:10.1.1"],\
           ["@stryker-mutator/jest-runner", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:10.1.1"],\
-          ["@types/chai-as-promised", "npm:8.0.2"],\
           ["@types/compression", "npm:1.8.1"],\
           ["@types/cookie-parser", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:1.4.10"],\
           ["@types/es6-promisify", "npm:6.0.4"],\
@@ -65,8 +64,6 @@ const RAW_RUNTIME_STATE =
           ["autobind-decorator", "npm:2.4.0"],\
           ["awilix", "npm:14.0.2"],\
           ["babel-loader", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:10.1.1"],\
-          ["chai", "npm:6.3.0"],\
-          ["chai-as-promised", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:8.0.2"],\
           ["chokidar", "npm:3.6.0"],\
           ["codeceptjs", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:4.2.10"],\
           ["compression", "npm:1.8.2"],\
@@ -109,7 +106,6 @@ const RAW_RUNTIME_STATE =
           ["sass-loader", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:17.1.1"],\
           ["serve-favicon", "npm:2.5.1"],\
           ["sinon", "npm:22.1.0"],\
-          ["sinon-chai", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:4.0.1"],\
           ["sonar-scanner", "npm:3.1.0"],\
           ["src", "link:./src::locator=lau-frontend%40workspace%3A."],\
           ["ssl-config", "npm:1.0.0"],\
@@ -7007,27 +7003,6 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
-    ["@types/chai", [\
-      ["npm:5.2.3", {\
-        "packageLocation": "./.yarn/cache/@types-chai-npm-5.2.3-5f61dbddda-e79947307d.zip/node_modules/@types/chai/",\
-        "packageDependencies": [\
-          ["@types/chai", "npm:5.2.3"],\
-          ["@types/deep-eql", "npm:4.0.2"],\
-          ["assertion-error", "npm:2.0.1"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
-    ["@types/chai-as-promised", [\
-      ["npm:8.0.2", {\
-        "packageLocation": "./.yarn/cache/@types-chai-as-promised-npm-8.0.2-7f20dac090-c1ff3eb32f.zip/node_modules/@types/chai-as-promised/",\
-        "packageDependencies": [\
-          ["@types/chai", "npm:5.2.3"],\
-          ["@types/chai-as-promised", "npm:8.0.2"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
     ["@types/compression", [\
       ["npm:1.8.1", {\
         "packageLocation": "./.yarn/cache/@types-compression-npm-1.8.1-f773fc9583-cd746c830a.zip/node_modules/@types/compression/",\
@@ -7083,15 +7058,6 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/@types-cookiejar-npm-2.1.5-f36531e52d-04d5990e87.zip/node_modules/@types/cookiejar/",\
         "packageDependencies": [\
           ["@types/cookiejar", "npm:2.1.5"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
-    ["@types/deep-eql", [\
-      ["npm:4.0.2", {\
-        "packageLocation": "./.yarn/cache/@types-deep-eql-npm-4.0.2-e6bc68cc92-249a27b0bb.zip/node_modules/@types/deep-eql/",\
-        "packageDependencies": [\
-          ["@types/deep-eql", "npm:4.0.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -8791,15 +8757,6 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
-    ["assertion-error", [\
-      ["npm:2.0.1", {\
-        "packageLocation": "./.yarn/cache/assertion-error-npm-2.0.1-8169d136f2-a0789dd882.zip/node_modules/assertion-error/",\
-        "packageDependencies": [\
-          ["assertion-error", "npm:2.0.1"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
     ["async", [\
       ["npm:2.6.4", {\
         "packageLocation": "./.yarn/cache/async-npm-2.6.4-3155e80151-df8e52817d.zip/node_modules/async/",\
@@ -9390,38 +9347,6 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
-    ["chai", [\
-      ["npm:6.3.0", {\
-        "packageLocation": "./.yarn/cache/chai-npm-6.3.0-96a034c691-8798b98c6d.zip/node_modules/chai/",\
-        "packageDependencies": [\
-          ["chai", "npm:6.3.0"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
-    ["chai-as-promised", [\
-      ["npm:8.0.2", {\
-        "packageLocation": "./.yarn/cache/chai-as-promised-npm-8.0.2-84997b3017-9723b6cda3.zip/node_modules/chai-as-promised/",\
-        "packageDependencies": [\
-          ["chai-as-promised", "npm:8.0.2"]\
-        ],\
-        "linkType": "SOFT"\
-      }],\
-      ["virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:8.0.2", {\
-        "packageLocation": "./.yarn/__virtual__/chai-as-promised-virtual-f27d574494/0/cache/chai-as-promised-npm-8.0.2-84997b3017-9723b6cda3.zip/node_modules/chai-as-promised/",\
-        "packageDependencies": [\
-          ["@types/chai", null],\
-          ["chai", "npm:6.3.0"],\
-          ["chai-as-promised", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:8.0.2"],\
-          ["check-error", "npm:2.1.3"]\
-        ],\
-        "packagePeers": [\
-          "@types/chai",\
-          "chai"\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
     ["chalk", [\
       ["npm:4.1.2", {\
         "packageLocation": "./.yarn/cache/chalk-npm-4.1.2-ba8b67ab80-cb3f3e5949.zip/node_modules/chalk/",\
@@ -9454,15 +9379,6 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/chardet-npm-2.2.0-9d840b17d0-78d1e5ba7b.zip/node_modules/chardet/",\
         "packageDependencies": [\
           ["chardet", "npm:2.2.0"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
-    ["check-error", [\
-      ["npm:2.1.3", {\
-        "packageLocation": "./.yarn/cache/check-error-npm-2.1.3-e17bcf3ed8-f1868d3db6.zip/node_modules/check-error/",\
-        "packageDependencies": [\
-          ["check-error", "npm:2.1.3"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -13737,7 +13653,6 @@ const RAW_RUNTIME_STATE =
           ["@opentelemetry/semantic-conventions", "npm:1.45.0"],\
           ["@stryker-mutator/core", "npm:10.1.1"],\
           ["@stryker-mutator/jest-runner", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:10.1.1"],\
-          ["@types/chai-as-promised", "npm:8.0.2"],\
           ["@types/compression", "npm:1.8.1"],\
           ["@types/cookie-parser", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:1.4.10"],\
           ["@types/es6-promisify", "npm:6.0.4"],\
@@ -13758,8 +13673,6 @@ const RAW_RUNTIME_STATE =
           ["autobind-decorator", "npm:2.4.0"],\
           ["awilix", "npm:14.0.2"],\
           ["babel-loader", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:10.1.1"],\
-          ["chai", "npm:6.3.0"],\
-          ["chai-as-promised", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:8.0.2"],\
           ["chokidar", "npm:3.6.0"],\
           ["codeceptjs", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:4.2.10"],\
           ["compression", "npm:1.8.2"],\
@@ -13802,7 +13715,6 @@ const RAW_RUNTIME_STATE =
           ["sass-loader", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:17.1.1"],\
           ["serve-favicon", "npm:2.5.1"],\
           ["sinon", "npm:22.1.0"],\
-          ["sinon-chai", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:4.0.1"],\
           ["sonar-scanner", "npm:3.1.0"],\
           ["src", "link:./src::locator=lau-frontend%40workspace%3A."],\
           ["ssl-config", "npm:1.0.0"],\
@@ -16649,32 +16561,6 @@ const RAW_RUNTIME_STATE =
           ["@sinonjs/samsam", "npm:10.0.2"],\
           ["diff", "npm:9.0.0"],\
           ["sinon", "npm:22.1.0"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
-    ["sinon-chai", [\
-      ["npm:4.0.1", {\
-        "packageLocation": "./.yarn/cache/sinon-chai-npm-4.0.1-931bd14bd4-cc417d1961.zip/node_modules/sinon-chai/",\
-        "packageDependencies": [\
-          ["sinon-chai", "npm:4.0.1"]\
-        ],\
-        "linkType": "SOFT"\
-      }],\
-      ["virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:4.0.1", {\
-        "packageLocation": "./.yarn/__virtual__/sinon-chai-virtual-ef532ee9fb/0/cache/sinon-chai-npm-4.0.1-931bd14bd4-cc417d1961.zip/node_modules/sinon-chai/",\
-        "packageDependencies": [\
-          ["@types/chai", null],\
-          ["@types/sinon", "npm:22.0.2"],\
-          ["chai", "npm:6.3.0"],\
-          ["sinon", "npm:22.1.0"],\
-          ["sinon-chai", "virtual:63e775422c2ac4c592e96cd011557d9e3a79e13d7312a2a8b545d97f303aff5a0c84b49220e9efc904e1a95528be2a1c75b0ad2cdf3483cfe18122f20ec17e54#npm:4.0.1"]\
-        ],\
-        "packagePeers": [\
-          "@types/chai",\
-          "@types/sinon",\
-          "chai",\
-          "sinon"\
         ],\
         "linkType": "HARD"\
       }]\
